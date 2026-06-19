@@ -130,6 +130,31 @@ Top customers ranked by spending.
 
 ---
 
+## API Documentation
+
+The project uses FastAPI and provides automatically generated API documentation.
+
+Swagger UI:
+http://localhost:8050/docs
+
+ReDoc:
+http://localhost:8050/redoc
+
+Available Endpoints:
+
+### Mock APIs
+
+* GET /mock/customers
+* GET /mock/orders
+* GET /mock/refunds
+
+### Analytics APIs
+
+* GET /analytics/summary
+* GET /analytics/revenue-trends
+* GET /analytics/top-customers
+
+
 ## Performance Optimizations
 
 * Bulk insert operations
